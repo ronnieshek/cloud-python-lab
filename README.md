@@ -20,6 +20,7 @@ Small Python scripts I wrote while learning cloud engineering. Each script simul
 | `loop_test.py` | Shows how indentation controls what a loop repeats |
 | `server_report.py` | Checks several servers in one loop |
 | `server_health.py` | Checks five servers and prints a summary count |
+| `response_check.py` | Checks a website response-time |
 
 ## Example output
 
