@@ -1,0 +1,3 @@
+OK: web-01 is 40% full
+CRITICAL: db-01 is 95% full
+WARNING: app-01 is 75% full
