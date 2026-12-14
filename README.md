@@ -21,6 +21,11 @@ Small Python scripts I wrote while learning cloud engineering. Each script simul
 | `server_report.py` | Checks several servers in one loop |
 | `server_health.py` | Checks five servers and prints a summary count |
 | `response_check.py` | Checks a website response-time |
+| `service_list.py` | Stores services in a list, prints the first one, counts them before and after .append(), then loops through them |
+| `db_health.py` | Checks database connection counts with zip, labels each OVERLOAD, BUSY or NORMAL, and prints a summary using three counters |
+| `inventory.py` | Stores servers as a list of dictionaries, reads values by key, classifies CPU usage, and updates one value |
+| `functions_lab.py` | Uses two reusable functions to calculate disk percentage and return a status |
+
 
 ## Example output
 
