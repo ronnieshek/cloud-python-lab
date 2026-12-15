@@ -1,3 +1,4 @@
 web-01,40
 db-01,95
 app-01,75
+cache-01,abc
