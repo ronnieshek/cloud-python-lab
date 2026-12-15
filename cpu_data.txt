@@ -1,0 +1,5 @@
+web-01,eu-west-2,35
+db-01,eu-west-2,88
+app-01,us-east-1,95
+cache-01,eu-west-2,n/a
+broken-line
