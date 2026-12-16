@@ -25,6 +25,9 @@ Small Python scripts I wrote while learning cloud engineering. Each script simul
 | `db_health.py` | Checks database connection counts with zip, labels each OVERLOAD, BUSY or NORMAL, and prints a summary using three counters |
 | `inventory.py` | Stores servers as a list of dictionaries, reads values by key, classifies CPU usage, and updates one value |
 | `functions_lab.py` | Uses two reusable functions to calculate disk percentage and return a status |
+| `file_report.py` | Reads server disk data from a file and writes a report |
+| `safe_report.py` | Skips bad lines and handles a missing file with try/except |
+| `cpu_report.py` | Reads CPU data, counts statuses, and saves a report file |
 
 
 ## Example output
